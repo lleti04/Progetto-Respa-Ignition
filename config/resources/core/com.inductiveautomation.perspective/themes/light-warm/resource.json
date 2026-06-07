@@ -1,0 +1,19 @@
+{
+  "scope": "G",
+  "description": "The light-warm theme for Perspective.",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json",
+    "index.css",
+    "variables.css"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "theme-manager",
+      "timestamp": "2026-06-05T10:27:22Z"
+    },
+    "lastModificationSignature": "9be4f273826c4fb820d61d18014fd51f7ac9c7ce94bd36c8af64bbe2eccc4cff"
+  }
+}

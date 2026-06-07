@@ -1,0 +1,59 @@
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Ignition runtime state, temporary files, and caches
+/tmp/
+/temp/
+/cache/
+/.cache/
+/jar-cache/
+/work/
+/runtime/
+/var/
+/db/
+/metricsdb/
+
+*.tmp
+*.temp
+*.bak
+
+# Gateway backups and exported archives
+*.gwbk
+*.zip
+
+# Local secrets and environment-specific overrides
+.env
+.env.*
+!.env.example
+!.env.sample
+*.secret
+*.secret.*
+secrets/
+**/secrets/
+
+# Project database documentation can be versioned
+!database/
+!database/**
+
+# Keep only the Ignition project named Prova
+!projects/
+projects/*
+!projects/.resources
+!projects/Prova/
+!projects/Prova/**
+
+# Keep Gateway configuration versionable
+!config/
+!config/**

@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "workstation1.png"
+  ],
+  "attributes": {
+    "width": 16,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-06-05T10:27:23Z"
+    },
+    "size": 297,
+    "lastModificationSignature": "4b8d30c1aa9785cf8c945ebe7ac9659c9ac09d3da772f75f24b954e3d5616518",
+    "height": 16
+  }
+}

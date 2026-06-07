@@ -1,0 +1,16 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "data.bin"
+  ],
+  "attributes": {
+    "lastModificationSignature": "bb27fa506097025d909d3f622f7047abd2e11248ec7122845c0674852ba19727",
+    "lastModification": {
+      "actor": "letiziads2004@gmail.com",
+      "timestamp": "2026-06-05T15:17:20Z"
+    }
+  }
+}

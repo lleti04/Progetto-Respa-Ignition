@@ -1,0 +1,16 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "uuid.txt"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "default",
+      "timestamp": "2026-06-05T10:27:21Z"
+    },
+    "lastModificationSignature": "00ca3f19473be8b9edbe515962c13d7309db4a669d45935ee85ec52005d90a54"
+  }
+}

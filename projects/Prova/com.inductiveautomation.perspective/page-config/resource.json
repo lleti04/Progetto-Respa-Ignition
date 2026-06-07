@@ -1,0 +1,16 @@
+{
+  "scope": "G",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json"
+  ],
+  "attributes": {
+    "lastModificationSignature": "6445a35e55cec26013d56d9d86d6c39896e167c7192b2b1c7bd12df8c529f8f8",
+    "lastModification": {
+      "actor": "letiziads2004@gmail.com",
+      "timestamp": "2026-06-05T15:17:26Z"
+    }
+  }
+}

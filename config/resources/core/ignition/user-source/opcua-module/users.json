@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "uuid": "c60bb87a-778d-430c-b4b7-8599e53e9be9",
+      "username": "opcuauser",
+      "schedule": "Always",
+      "password": "[ADD5ECFB]92da0c3811decd18b85a4f0b15d0d31d71f263277387b01bb5871b815ebe02cd",
+      "passwordDate": "20260605.122721490+0200",
+      "passwordHistory": [],
+      "createdDate": "20260605.122721490+0200",
+      "lastModifiedDate": "20260605.122721490+0200",
+      "roles": [
+        "02734e62-59f2-4562-a22b-5b11706fb4be"
+      ],
+      "extraProps": [],
+      "scheduleAdjustments": [],
+      "contactInfos": []
+    }
+  ],
+  "roles": [
+    {
+      "uuid": "02734e62-59f2-4562-a22b-5b11706fb4be",
+      "rolename": "ReadWrite",
+      "description": "OPC UA clients will authenticate against this profile by default.",
+      "createdDate": "20260605.122721490+0200",
+      "lastModifiedDate": "20260605.122721490+0200"
+    }
+  ]
+}

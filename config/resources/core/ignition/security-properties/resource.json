@@ -1,0 +1,16 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "system-init",
+      "timestamp": "2026-06-05T10:27:17Z"
+    },
+    "lastModificationSignature": "25dd40a21766c30c52a1f81501bd300c98b502042ed84c2f0c3599281594de30"
+  }
+}

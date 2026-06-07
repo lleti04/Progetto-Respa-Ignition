@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "logic_and.png"
+  ],
+  "attributes": {
+    "width": 32,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-06-05T10:27:23Z"
+    },
+    "size": 1138,
+    "lastModificationSignature": "15f799bdc85a4ceac11fe0d2f93da8f57f0d39245b9bbcdc599a479abe8a42a4",
+    "height": 32
+  }
+}

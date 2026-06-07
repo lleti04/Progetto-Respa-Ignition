@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "media_stop_red.png"
+  ],
+  "attributes": {
+    "width": 48,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-06-05T10:27:24Z"
+    },
+    "size": 327,
+    "lastModificationSignature": "6b2c31673567b1d9e4e32c5be62d084044ab517de4866df8c902d35e7943e930",
+    "height": 48
+  }
+}

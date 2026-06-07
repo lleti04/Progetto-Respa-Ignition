@@ -1,0 +1,19 @@
+{
+  "scope": "A",
+  "description": "OPC UA clients will authenticate against this profile by default.",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json",
+    "users.json"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "unknown",
+      "timestamp": "2026-06-05T10:27:21Z"
+    },
+    "uuid": "fbe64235-2c3b-42cf-9a47-3956861d24a1",
+    "lastModificationSignature": "3ef4ff80a9de5ad64b3c1d1ed751ec70dfe4717b2265cb9367762a294917af69"
+  }
+}

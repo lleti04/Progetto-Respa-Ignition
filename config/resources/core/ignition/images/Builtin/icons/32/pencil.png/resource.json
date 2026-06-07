@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "pencil.png"
+  ],
+  "attributes": {
+    "width": 32,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-06-05T10:27:23Z"
+    },
+    "size": 740,
+    "lastModificationSignature": "fade2aa3828087dbfd3f5d5b55413a84f4eddb6c661f605e620cc69b6c51697e",
+    "height": 32
+  }
+}

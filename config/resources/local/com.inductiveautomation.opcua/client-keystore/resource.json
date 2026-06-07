@@ -1,0 +1,16 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "keystore.pfx"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "default",
+      "timestamp": "2026-06-05T10:27:21Z"
+    },
+    "lastModificationSignature": "cf5e5e3d1d76ac7a318df6f640c564c74d204f7f645b84cd2a7a13fd281538b5"
+  }
+}

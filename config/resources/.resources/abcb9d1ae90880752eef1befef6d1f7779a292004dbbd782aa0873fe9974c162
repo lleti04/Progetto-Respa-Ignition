@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "uuid": "c861424d-4171-4399-875a-81a7098c5447",
+      "username": "letiziads2004@gmail.com",
+      "schedule": "Always",
+      "password": "[3098cfd2]3702b612ff31924e1a5c211203dae4ce7b5ce7c64c50e5ff5dc40a7267ad29eb",
+      "passwordDate": "20260605.122717252+0200",
+      "passwordHistory": [],
+      "createdDate": "20260605.122717252+0200",
+      "lastModifiedDate": "20260605.122717252+0200",
+      "roles": [
+        "648cebc2-ac67-4d17-b30c-227dacbf08c5"
+      ],
+      "extraProps": [],
+      "scheduleAdjustments": [],
+      "contactInfos": []
+    }
+  ],
+  "roles": [
+    {
+      "uuid": "648cebc2-ac67-4d17-b30c-227dacbf08c5",
+      "rolename": "Administrator",
+      "createdDate": "20260605.122717252+0200",
+      "lastModifiedDate": "20260605.122717252+0200"
+    }
+  ]
+}

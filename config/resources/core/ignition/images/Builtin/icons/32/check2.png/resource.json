@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "check2.png"
+  ],
+  "attributes": {
+    "width": 32,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-06-05T10:27:23Z"
+    },
+    "size": 794,
+    "lastModificationSignature": "a06ac78059a719c4249aa3275c601ab839376d66c2cdfa569dfe0df86d6f1eba",
+    "height": 32
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "id_card_add.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-06-05T10:27:23Z"
+    },
+    "size": 517,
+    "lastModificationSignature": "1dea6f09e12ec321fee3daf448d0e27ab5074badc3665f6f8e91e9178656f707",
+    "height": 24
+  }
+}

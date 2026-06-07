@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "export1.png"
+  ],
+  "attributes": {
+    "width": 48,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-06-05T10:27:23Z"
+    },
+    "size": 694,
+    "lastModificationSignature": "74e0ebf8130ce644da0de980f4b72c6ed7b21767ecaad50a25aee8c9224729c1",
+    "height": 48
+  }
+}

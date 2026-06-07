@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "businessman_add.png"
+  ],
+  "attributes": {
+    "width": 16,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-06-05T10:27:23Z"
+    },
+    "size": 490,
+    "lastModificationSignature": "e9b48b3cdbc49c7350d8a4dc8ac9d5f60a730eddbc63f12d31f0282ba58de43c",
+    "height": 16
+  }
+}

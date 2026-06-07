@@ -1,0 +1,20 @@
+{
+  "scope": "A",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "arrow_down_green.png"
+  ],
+  "attributes": {
+    "width": 24,
+    "format": "PNG",
+    "lastModification": {
+      "actor": "import",
+      "timestamp": "2026-06-05T10:27:23Z"
+    },
+    "size": 431,
+    "lastModificationSignature": "8f63e30b996a1190f5d7a8152e2d40621d04138e5079bee3e60d9713455e866c",
+    "height": 24
+  }
+}
